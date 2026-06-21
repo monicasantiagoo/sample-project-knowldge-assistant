@@ -1,0 +1,13 @@
+Mapping ID,Source System,Source Table,Source Field,Target System,Target Table,Target Field,Transformation Rule,Required?,Owner,Notes
+MAP-001,NovaLead,NB_LEAD_STAGING,lead_id,NovaCRM,NB_CUSTOMER_PROFILE,external_lead_id,Direct mapping,Yes,BSA Team,Primary source lead identifier
+MAP-002,NovaLead,NB_LEAD_STAGING,email_address,NovaCRM,NB_CUSTOMER_CONTACT,email,Lowercase and trim spaces,Yes,BSA Team,Used for email contact lookup
+MAP-003,NovaLead,NB_LEAD_STAGING,first_name,NovaCRM,NB_CUSTOMER_PROFILE,given_name,Trim spaces and convert to proper case,Yes,BSA Team,Name standardization
+MAP-004,NovaLead,NB_LEAD_STAGING,last_name,NovaCRM,NB_CUSTOMER_PROFILE,family_name,Trim spaces and convert to proper case,Yes,BSA Team,Name standardization
+MAP-005,NovaLead,NB_LEAD_STAGING,mobile_number,NovaCRM,NB_CUSTOMER_CONTACT,mobile_no,Remove spaces and hyphens,No,Data Support Team,Optional if email exists
+MAP-006,NovaLead,NB_LEAD_STAGING,campaign_code,NovaCRM,NB_CAMPAIGN_ACTIVITY,campaign_id,Lookup using NB_CAMPAIGN_REFERENCE,Yes,Marketing Ops,Invalid codes must be rejected
+MAP-007,NovaLead,NB_LEAD_STAGING,consent_status,NovaCRM,NB_CUSTOMER_CONSENT,email_consent_flag,Y if consent_status = OPT_IN else N,Yes,Compliance SME,Used for email permission
+MAP-008,NovaLead,NB_LEAD_STAGING,lead_created_dt,NovaCRM,NB_CUSTOMER_PROFILE,created_datetime,Convert to UTC timestamp,Yes,App Dev Team,Source timezone is Asia/Manila
+MAP-009,NovaLead,NB_LEAD_STAGING,source_channel,NovaCRM,NB_CAMPAIGN_ACTIVITY,channel_code,Map WEB to DIGITAL and BRANCH to OFFLINE,No,Marketing Ops,Default UNKNOWN if blank
+MAP-010,NovaLead,NB_LEAD_STAGING,birth_date,NovaCRM,NB_CUSTOMER_PROFILE,date_of_birth,Format YYYY-MM-DD,No,BSA Team,Reject invalid dates
+MAP-011,NovaLead,NB_LEAD_STAGING,preferred_language,NovaCRM,NB_CUSTOMER_PROFILE,language_preference,Map EN to English and FR to French,No,BSA Team,Default English if blank
+MAP-012,NovaLead,NB_LEAD_STAGING,lead_score,NovaCRM,NB_CAMPAIGN_ACTIVITY,priority_score,Direct mapping; must be 0 to 100,No,Marketing Ops,Used for prioritization

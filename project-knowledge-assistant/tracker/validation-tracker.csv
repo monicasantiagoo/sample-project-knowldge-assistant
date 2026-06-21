@@ -1,0 +1,6 @@
+Test ID,User Question,Expected Source,Expected Answer,Result,Gap or Action Needed,Owner,Status
+T001,What is the source table for email_address?,docs/mappings/source-target-mapping.csv,NB_LEAD_STAGING,Not Started,,BSA Team,Open
+T002,What does consent_status map to?,docs/mappings/source-target-mapping.csv,email_consent_flag in NB_CUSTOMER_CONSENT,Not Started,,Compliance SME,Open
+T003,Which Jenkins job deploys to UAT?,jenkins/job-inventory.csv,NB-MS-DEPLOY-UAT,Not Started,,DevOps Release Team,Open
+T004,What folder contains SQL patch scripts?,bitbucket/repo-structure.md,/sql/patch,Not Started,,App Dev Lead,Open
+T005,Who owns nightly sync mismatch?,docs/escalation-matrix/escalation-matrix.csv,Data Support Team,Not Started,,Project PM,Open

@@ -1,0 +1,6 @@
+Dependency ID,Parent Table,Child Table,Join Key,Relationship Type,Used In Process,Owner,Notes
+DEP-001,NB_CUSTOMER_PROFILE,NB_CUSTOMER_CONTACT,customer_id,One-to-Many,Customer contact load,BSA Team,A customer can have multiple contact records
+DEP-002,NB_CUSTOMER_PROFILE,NB_CUSTOMER_CONSENT,customer_id,One-to-One,Consent load,Compliance SME,Consent must exist for email communication
+DEP-003,NB_CAMPAIGN_REFERENCE,NB_CAMPAIGN_ACTIVITY,campaign_id,One-to-Many,Campaign activity load,Marketing Ops,Activity depends on valid campaign reference
+DEP-004,NB_LEAD_STAGING,NB_REJECTED_RECORDS,lead_id,One-to-Many,Error handling,Data Support Team,Rejected rows link back to staging lead ID
+DEP-005,NB_BATCH_CONTROL,NB_LEAD_STAGING,batch_id,One-to-Many,Nightly batch validation,Data Support Team,Used for count reconciliation

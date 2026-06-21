@@ -1,0 +1,26 @@
+pipeline {
+    agent any
+    stages {
+        stage('Checkout') {
+            steps { echo 'Checkout from Bitbucket repository' }
+        }
+        stage('Install Dependencies') {
+            steps { echo 'Install build dependencies' }
+        }
+        stage('Static Scan') {
+            steps { echo 'Run static and dependency scans' }
+        }
+        stage('Unit Test') {
+            steps { echo 'Run unit tests' }
+        }
+        stage('Package') {
+            steps { echo 'Create nb-ms-uat.zip package' }
+        }
+        stage('Deploy to UAT') {
+            steps { echo 'Deploy package to UAT environment' }
+        }
+        stage('Post-Deployment Validation') {
+            steps { echo 'Run mapping validation and smoke checks' }
+        }
+    }
+}

@@ -1,0 +1,4 @@
+lead_id,email_address,first_name,last_name,mobile_number,campaign_code,consent_status,lead_created_dt,source_channel,birth_date,preferred_language,lead_score
+LD-10001,ana.reyes@example.test,Ana,Reyes,09170000001,CMP-WEB-001,OPT_IN,2026-06-18 09:15:00,WEB,1998-05-12,EN,82
+LD-10002,marco.santos@example.test,Marco,Santos,09170000002,CMP-BRN-002,OPT_OUT,2026-06-18 10:10:00,BRANCH,1995-11-20,EN,55
+LD-10003,lina.chan@example.test,Lina,Chan,09170000003,CMP-WEB-001,UNKNOWN,2026-06-18 11:05:00,WEB,1999-03-08,FR,70

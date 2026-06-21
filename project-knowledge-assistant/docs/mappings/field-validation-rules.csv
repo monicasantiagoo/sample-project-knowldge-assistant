@@ -1,0 +1,6 @@
+Rule ID,Field,Validation Rule,Reject Condition,Owner
+VAL-001,email_address,Must contain @ and valid domain,Blank or invalid email format,BSA Team
+VAL-002,campaign_code,Must exist in NB_CAMPAIGN_REFERENCE,Campaign code not found,Marketing Ops
+VAL-003,consent_status,Allowed values are OPT_IN OPT_OUT UNKNOWN,Any other value,Compliance SME
+VAL-004,lead_created_dt,Must be valid date/time,Invalid or future date,App Dev Team
+VAL-005,lead_score,Must be between 0 and 100,Less than 0 or greater than 100,Marketing Ops

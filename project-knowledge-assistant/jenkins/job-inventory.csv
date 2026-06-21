@@ -1,0 +1,6 @@
+Job Name,Purpose,Environment,Trigger,Related Repo,Related File,Owner,Backup Owner,Expected Output,Notes
+NB-MS-BUILD-UAT,Builds the UAT package for NovaBridge Marketing Sync,UAT,Manual or Bitbucket webhook,novabridge-marketing-sync,Jenkinsfile,DevOps Build Team,App Dev Lead,Build artifact nb-ms-uat.zip,Run before UAT deployment
+NB-MS-DEPLOY-UAT,Deploys the approved UAT package to the UAT application server,UAT,Manual approval,novabridge-marketing-sync,Jenkinsfile,DevOps Release Team,Environment Support,UAT deployment completed,Requires approved build artifact
+NB-MS-NIGHTLY-SYNC-CHECK,Checks nightly source-to-target sync counts,UAT,Scheduled 2:00 AM,novabridge-marketing-sync,tests/uat/nightly-sync-check.sql,Data Support Team,BSA Lead,Sync count report,Used to detect missing batches
+NB-MS-DEPENDENCY-SCAN,Runs dependency and vulnerability scan,DEV/UAT,Scheduled or manual,novabridge-marketing-sync,Jenkinsfile,DevSecOps Team,DevOps Build Team,Scan report,Check before deployment
+NB-MS-MAPPING-VALIDATION,Validates field mapping rules against test records,UAT,Manual,novabridge-marketing-sync,tests/uat/mapping-validation.sql,BSA Team,Data Support Team,Mapping validation result,Used during mapping changes

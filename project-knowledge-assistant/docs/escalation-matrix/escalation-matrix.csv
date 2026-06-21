@@ -1,0 +1,8 @@
+Topic,Primary Owner,Backup Owner,When to Contact,Reference File
+Field mapping,BSA Team,Data Support Team,When source or target mapping is unclear,docs/mappings/source-target-mapping.csv
+Campaign reference,Marketing Ops,BSA Team,When campaign code or channel mapping is unclear,docs/mappings/source-target-mapping.csv
+Consent mapping,Compliance SME,BSA Team,When consent_status or email_consent_flag is involved,docs/mappings/source-target-mapping.csv
+Jenkins build issue,DevOps Build Team,App Dev Lead,When NB-MS-BUILD-UAT fails,jenkins/common-errors.md
+Jenkins deployment issue,DevOps Release Team,Environment Support,When NB-MS-DEPLOY-UAT fails,jenkins/deployment-flow.md
+Nightly sync mismatch,Data Support Team,BSA Lead,When source and target counts do not match,docs/process-docs/nightly-sync-process.md
+Copilot answer gap,Project PM,BSA Lead,When answer is Not Found or unclear,tracker/unanswered-questions.md

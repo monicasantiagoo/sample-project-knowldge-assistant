@@ -1,0 +1,6 @@
+Job Name,Parameter,Sample Value,Required?,Description
+NB-MS-DEPLOY-UAT,BUILD_VERSION,1.4.2-uat,Yes,Build package version to deploy
+NB-MS-DEPLOY-UAT,DEPLOY_ENV,UAT,Yes,Target deployment environment
+NB-MS-NIGHTLY-SYNC-CHECK,BATCH_DATE,2026-06-18,Yes,Date of batch records to validate
+NB-MS-MAPPING-VALIDATION,MAPPING_VERSION,MAP-2026-06,Yes,Approved mapping version to test
+NB-MS-DEPENDENCY-SCAN,SCAN_LEVEL,standard,No,Scan mode: standard or deep
